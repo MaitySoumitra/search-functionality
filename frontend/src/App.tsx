@@ -40,13 +40,13 @@ function App() {
 
     return (
         <div className="max-w-[1440px] px-20 mx-auto py-10">
-           
+
             <input
                 type="text"
                 value={input}
-                onChange={(e) => setInput(e.target.value)} 
+                onChange={(e) => setInput(e.target.value)}
                 className="p-2 border rounded-md "
-                />
+            />
 
             <button onClick={filteredSearch}>Search</button>
             {brands.map((item) => (
@@ -66,8 +66,8 @@ function App() {
                 </label>
             ))}
             <div className="max-w-[1440px] grid grid-cols-3 gap-6 mx-auto  pt-10">
-            {products.map((product) => (
-                
+                {products.map((product) => (
+
                     <div className=" p-4 border shadow-md rounded-lg min-h-2xl">
 
                         <p>{product.name}</p>
@@ -76,9 +76,9 @@ function App() {
                         <p>Rs. {product.price}</p>
 
                     </div>
-               
-            ))}
-             </div>
+
+                ))}
+            </div>
         </div>
     )
 }

@@ -33,7 +33,8 @@ mongoose
 
 /* ================= ROUTES ================= */
 app.use('/api/products', require('./routes/productRoute'))
-app.use('/api/products', require('./routes/productRoute'))
+
+app.use('/api/cupons', require('./routes/cuponRoute'))
 /* ================= DEFAULT ROUTE ================= */
 /* ================= ERROR HANDLER ================= */
 app.use((err, req, res, next) => {
